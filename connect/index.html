@@ -217,7 +217,6 @@
                 name: 'NYMLR @ Intuit',
                 hi: 'Great meeting you at NYMLR @ Intuit 👋',
                 sub: 'Dec 3, 2026',
-                note: 'Pick a time to continue the conversation, or save my contact.',
                 demo: null
             }
         };
@@ -228,7 +227,8 @@
         if (ev) {
             document.getElementById('event-hi').textContent = ev.hi;
             document.getElementById('event-sub').textContent = ev.sub;
-            document.getElementById('event-note').textContent = ev.note;
+            if (ev.note) document.getElementById('event-note').textContent = ev.note;
+            else document.getElementById('event-note').remove();
             document.getElementById('event').classList.add('show');
 
             // Tag Calendly bookings with the event so you know where they came from
