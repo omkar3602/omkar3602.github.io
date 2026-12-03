@@ -248,6 +248,13 @@
             }
         }
 
+        // On phones and tablets, open LinkedIn in the same tab. A new tab hands off to the
+        // LinkedIn app and leaves an empty tab behind; the same tab keeps this page underneath.
+        if (window.matchMedia('(pointer: coarse)').matches) {
+            const li = document.querySelector('.btn-li');
+            li.removeAttribute('target');
+        }
+
         // "Save contact": downloads a vCard that opens straight into the phone's contacts
         // Contact card details. Add your number as it should be dialed, e.g. '+1 201 555 0123'.
         const CONTACT_PHONE = '+1 934 263 3316';
