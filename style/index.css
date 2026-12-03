@@ -197,7 +197,10 @@ form.contact-form { display: flex; flex-direction: column; gap: 16px; }
 .contact-form button:hover { transform: translateY(-2px); }
 
 footer { border-top: 1px solid var(--line); padding: 32px 0; }
-footer .wrap { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--ink-soft); }
+footer .wrap { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px 24px; font-size: 13px; color: var(--ink-soft); }
+footer .privacy { font-size: 12px; }
+footer .privacy a { text-decoration: underline; }
+footer .privacy a:hover { color: var(--accent-2); }
 footer .socials { margin-top: 0; }
 footer .socials a { width: 34px; height: 34px; }
 footer .socials svg { width: 14px; height: 14px; }
@@ -224,4 +227,5 @@ footer .socials svg { width: 14px; height: 14px; }
     section { padding: 90px 0; }
     .project-grid { grid-template-columns: 1fr; }
     .contact-left, .contact-right { padding: 32px 24px; }
+    footer .privacy { padding-right: 58px; }
 }
